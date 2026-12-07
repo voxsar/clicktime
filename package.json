@@ -34,15 +34,15 @@
     "leader-line": "^1.0.7",
     "luxon": "^3.4.4",
     "masonry-layout": "^4.2.2",
-    "moment": "^2.29.4",
+    "moment": "^2.31.0",
     "packery": "^2.1.2",
     "tailwind": "^4.0.0",
     "tether-shepherd": "^1.8.1",
-    "tinymce": "5.10.9",
+    "tinymce": "8.9.3",
     "tinymce-mention": "^4.0.2",
     "tippy.js": "^6.3.7",
      "@popperjs/core": "^2.11.8",
-    "uppy": "^3.21.0"
+    "uppy": "^6.0.8"
   },
   "devDependencies": {
     "@babel/eslint-parser": "^7.22.15",
